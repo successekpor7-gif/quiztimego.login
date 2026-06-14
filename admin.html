@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Panel</title>
+  <link rel="stylesheet" href="theme.css" />
+</head>
+<body>
+  <div class="container admin-page">
+    <h1>Admin Panel</h1>
+    <p class="admin-note">Manage quiz availability and user entries.</p>
+
+    <div class="admin-controls">
+      <button id="toggle-quiz-btn" type="button">Disable Quiz</button>
+      <a href="index.html" class="back-link">Back to quiz</a>
+    </div>
+
+    <div id="admin-id-box" class="admin-id-box"></div>
+    <div id="admin-status" class="status-message"></div>
+    <ul id="admin-users" class="admin-list"></ul>
+  </div>
+
+  <script src="admin-protect.js"></script>
+  <script src="admin.js"></script>
+</body>
+</html>
